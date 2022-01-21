@@ -1,1 +1,1 @@
-Movement of bot-------collection of leaves---------indication-----------------------------------------------
+|Movement of bot|-------|collection of leaves|---------|indication|----------------------------------------
