@@ -1,0 +1,1 @@
+!****(Path:/storage/emulated/0/DCIM/CAMERA/IMG20220121110106-0.1JPG)
