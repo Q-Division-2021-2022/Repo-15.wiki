@@ -1,1 +1,0 @@
-![IMG-20220128-WA0002](https://user-images.githubusercontent.com/97239572/151531397-b5394554-d26e-40dc-a370-8f8e66e119c9.jpg
