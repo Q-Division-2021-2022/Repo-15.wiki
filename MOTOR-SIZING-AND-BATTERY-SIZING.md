@@ -11,8 +11,7 @@ MASS = volume of container * Density of PVC
 TOTAL MASS = 4*(Volume of container*density 
                 of PVC) 
            = 4 *(20*1.522+6.5*1.38)
-
-            = 1.314 kg 
+           = 1.314 kg 
 
 MASS OF DC MOTOR = 4 * 0.09 = 0.36 KG 
 
@@ -45,12 +44,12 @@ BATTERY SIZING
 
 FOS = 1.5
 AFTER MULTIPLYING FOS WE GET 
-12 V - 1.95A
-5 V- 0.15 A 
-3 V - 0.3 A 
+|12 V - 1.95A|
+|5 V- 0.15 A |
+|3 V - 0.3 A |
 
 WE REQUIRE IT FOR 2 HRS
 CAPACITIES WHICH WE REQUIRE WILL BE 
-12 V -7.8 Ah 
-5V -7.15 Ah 
-3V - 1.2 Ah 
+|12 V -7.8 Ah|
+|5V -7.15 Ah |
+|3V - 1.2 Ah |
