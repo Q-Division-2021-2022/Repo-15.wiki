@@ -64,7 +64,7 @@ BATTERY SIZING
 |1|Dc motor|12 V|1300mA|
 |2|Aurdino mega 2560|12V|100 mA|
 |3|IR Sensor|5V|20 mA|
-|4|lED|3V|200 mA|
+|4|LED|3V|200 mA|
 
 FOS = 1.5
 
